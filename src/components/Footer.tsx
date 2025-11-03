@@ -82,23 +82,23 @@ const Footer = () => {
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-primary flex-shrink-0 mt-1" />
                 <span className="text-navy-foreground/70">
-                  Calle Principal 123, Madrid, España
+                 Plaza de armas, Santiago de chile
                 </span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-primary flex-shrink-0" />
-                <span className="text-navy-foreground/70">+34 900 123 456</span>
+                <span className="text-navy-foreground/70">+56 900 123 456</span>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-primary flex-shrink-0" />
-                <span className="text-navy-foreground/70">info@cleanpro.es</span>
+                <span className="text-navy-foreground/70">info@cleanpro.cl</span>
               </li>
             </ul>
           </div>
         </div>
 
         <div className="border-t border-navy-foreground/10 pt-8 text-center text-navy-foreground/60">
-          <p>&copy; 2024 CleanPro. Todos los derechos reservados.</p>
+          <p>&copy; 2026 CleanPro. Todos los derechos reservados.</p>
         </div>
       </div>
     </footer>
