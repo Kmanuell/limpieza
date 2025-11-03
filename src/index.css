@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 160 84% 8%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 160 84% 8%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 160 84% 8%;
+
+    --primary: 160 84% 39%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 160 100% 25%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 160 10% 95%;
+    --muted-foreground: 160 10% 45%;
+
+    --accent: 84 100% 50%;
+    --accent-foreground: 160 84% 8%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 160 20% 90%;
+    --input: 160 20% 90%;
+    --ring: 160 84% 39%;
+
+    --radius: 0.75rem;
+
+    --teal: 160 100% 25%;
+    --teal-foreground: 0 0% 100%;
+
+    --lime: 84 100% 50%;
+    --lime-foreground: 160 84% 8%;
+
+    --navy: 220 60% 12%;
+    --navy-foreground: 0 0% 100%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 160 20% 26%;
+    --sidebar-primary: 160 84% 39%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 160 10% 95%;
+    --sidebar-accent-foreground: 160 84% 39%;
+    --sidebar-border: 160 20% 90%;
+    --sidebar-ring: 160 84% 39%;
+  }
+
+  .dark {
+    --background: 220 60% 12%;
+    --foreground: 0 0% 100%;
+
+    --card: 220 50% 16%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 220 50% 16%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 160 84% 39%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 160 100% 25%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 40% 20%;
+    --muted-foreground: 160 20% 70%;
+
+    --accent: 84 100% 50%;
+    --accent-foreground: 160 84% 8%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 40% 25%;
+    --input: 220 40% 25%;
+    --ring: 160 84% 39%;
+
+    --teal: 160 100% 25%;
+    --teal-foreground: 0 0% 100%;
+
+    --lime: 84 100% 50%;
+    --lime-foreground: 160 84% 8%;
+
+    --navy: 220 60% 12%;
+    --navy-foreground: 0 0% 100%;
+
+    --sidebar-background: 220 50% 16%;
+    --sidebar-foreground: 0 0% 90%;
+    --sidebar-primary: 160 84% 39%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 40% 20%;
+    --sidebar-accent-foreground: 0 0% 90%;
+    --sidebar-border: 220 40% 25%;
+    --sidebar-ring: 160 84% 39%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
